@@ -1,0 +1,44 @@
+
+name: Compilar ADM Android 15
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'adm-android-15/**'
+      - '.github/workflows/android-build-adm.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obter código
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Configurar Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Compilar ADM
+        working-directory: adm-android-15
+        run: gradle assembleDebug
+
+      - name: Guardar APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: adm-android-15-debug
+          path: adm-android-15/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
