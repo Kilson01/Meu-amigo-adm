@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1062113588324",
+    "firebase_url": "https://meu-amigo-274ba-default-rtdb.firebaseio.com",
+    "project_id": "meu-amigo-274ba",
+    "storage_bucket": "meu-amigo-274ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062113588324:android:81888c33d8f4a5c7a31b71",
+        "android_client_info": {
+          "package_name": "com.grandemeuamigo.adm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBINA9j6sDSP6Ae9GaPyULDHI2fNpXCmjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062113588324:android:b1d186388e4b6f41a31b71",
+        "android_client_info": {
+          "package_name": "com.grandemeuamigo.agente"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBINA9j6sDSP6Ae9GaPyULDHI2fNpXCmjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
